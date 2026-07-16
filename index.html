@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css">
+  <title>Brewed & Co. – Artisan Coffee</title>
+
+  <!-- =====================================================
+       Developer: Syed Muzamil
+       Project   : Brewed & Co. — Café Website
+       Built with: HTML5 + CSS3 (no frameworks)
+       Portfolio : [your-netlify-link].netlify.app
+  ====================================================== -->
+
+  <!-- SEO Meta Tags — shows clients you think beyond just design -->
+  <meta name="description" content="Brewed & Co. is a specialty artisan coffee café in Hyderabad serving hand-crafted espresso, fresh pastries, and good vibes." />
+  <meta name="author" content="Syed Muzamil — Frontend Developer, Hyderabad" />
+  <meta name="keywords" content="café, coffee, artisan, espresso, Hyderabad, specialty coffee" />
+
+  <!-- Open Graph — makes link previews look great on WhatsApp/LinkedIn -->
+  <meta property="og:title"       content="Brewed & Co. – Artisan Coffee, Hyderabad" />
+  <meta property="og:description" content="Hand-crafted espresso, freshly baked pastries, and a warm corner in the city just for you." />
+  <meta property="og:type"        content="website" />
+
+  <!-- Browser tab emoji favicon — small detail clients notice -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Custom cursor dots (hidden on mobile) -->
+  <div class="cursor"     id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ============================================================
+       DEVELOPER SIGNATURE BADGE
+       This tells clients YOU built this — professional & genuine
+  ============================================================ -->
+  <a href="#" class="dev-badge" title="Website designed & developed by Syed Muzamil">
+    <span class="dot"></span>
+    Built by Syed Muzamil
+  </a>
+
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <nav id="navbar">
+    <a href="#home" class="nav-logo">Brewed <span>&</span> Co.</a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section id="home">
+    <div class="hero-content">
+      <span class="hero-label">Est. 2018 · Artisan Coffee</span>
+      <h1>Where Every Cup Tells a <em>Story</em></h1>
+      <p>Hand-crafted espresso, freshly baked pastries, and a warm corner in the city just for you.</p>
+      <div class="hero-buttons">
+        <a href="#menu"    class="btn-primary">Explore Our Menu</a>
+        <a href="#contact" class="btn-outline">Find Us</a>
+      </div>
+    </div>
+    <!-- Scroll hint bounces at bottom of hero -->
+    <div class="scroll-hint">Scroll</div>
+  </section>
+
+
+  <!-- ============================================================
+       ABOUT SECTION
+  ============================================================ -->
+  <section id="about">
+
+    <div class="about-img-wrap reveal">
+      <img
+        src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=700&q=80"
+        alt="Inside Brewed & Co. café"
+      />
+    </div>
+
+    <div class="about-text reveal">
+      <p class="section-label">Our Story</p>
+      <h2 class="section-title">More Than Just Coffee — It's a Community</h2>
+      <div class="section-divider"></div>
+
+      <p>
+        Brewed &amp; Co. was born from a simple belief: great coffee should bring people together.
+        Founded in 2018 by two friends with a shared passion for specialty beans, we set out to create
+        a neighbourhood space where quality and comfort coexist.
+      </p>
+      <p>
+        Every bean we use is ethically sourced directly from small farms in Ethiopia, Colombia, and Guatemala.
+        Our roasting process is done in-house — in small batches — so each cup is as fresh as it gets.
+      </p>
+
+      <div class="about-stats">
+        <div class="stat-item">
+          <h3>12+</h3>
+          <p>Bean Origins</p>
+        </div>
+        <div class="stat-item">
+          <h3>6K+</h3>
+          <p>Happy Customers</p>
+        </div>
+        <div class="stat-item">
+          <h3>5★</h3>
+          <p>Average Rating</p>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- ============================================================
+       MENU SECTION
+  ============================================================ -->
+  <section id="menu">
+
+    <div class="menu-intro reveal">
+      <p class="section-label">What We Offer</p>
+      <h2 class="section-title">Our Menu</h2>
+      <div class="section-divider"></div>
+      <p style="color:var(--warm-gray);">From your morning espresso to an afternoon slice — we've got you covered all day long.</p>
+    </div>
+
+    <div class="menu-tabs reveal">
+      <button class="tab-btn active">All Items</button>
+      <button class="tab-btn">Coffee</button>
+      <button class="tab-btn">Tea</button>
+      <button class="tab-btn">Pastries</button>
+    </div>
+
+    <div class="menu-grid">
+
+      <div class="menu-card reveal">
+        <div class="card-img-wrap">
+          <img src="sebastian-coman-photography-7D43yvQt960-unsplash.jpg" alt="Espresso" />
+        </div>
+        <div class="menu-card-body">
+          <div><h3>Classic Espresso</h3><p>Single origin Ethiopian blend</p></div>
+          <span class="menu-price">₹120</span>
+        </div>
+      </div>
+
+      <div class="menu-card reveal">
+        <div class="card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=500&q=70" alt="Cappuccino" />
+        </div>
+        <div class="menu-card-body">
+          <div><h3>Velvet Cappuccino</h3><p>Rich espresso with micro-foam</p></div>
+          <span class="menu-price">₹180</span>
+        </div>
+      </div>
+
+      <div class="menu-card reveal">
+        <div class="card-img-wrap">
+          <img src="amr-taha-LV39QQ44zmg-unsplash.jpg" alt="Cold Brew" />
+        </div>
+        <div class="menu-card-body">
+          <div><h3>Cold Brew Float</h3><p>24-hour steep, vanilla ice cream</p></div>
+          <span class="menu-price">₹220</span>
+        </div>
+      </div>
+
+      <div class="menu-card reveal">
+        <div class="card-img-wrap">
+          <img src="jojo-yuen-sharemyfoodd-Zh7gybVsH_I-unsplash.jpg" alt="Matcha Latte" />
+        </div>
+        <div class="menu-card-body">
+          <div><h3>Matcha Latte</h3><p>Ceremonial grade + oat milk</p></div>
+          <span class="menu-price">₹200</span>
+        </div>
+      </div>
+
+      <div class="menu-card reveal">
+        <div class="card-img-wrap">
+          <img src="personalgraphic-com-VzUE5RtCuBA-unsplash.jpg" />
+        </div>
+        <div class="menu-card-body">
+          <div><h3>Butter Croissant</h3><p>Freshly baked every morning</p></div>
+          <span class="menu-price">₹110</span>
+        </div>
+      </div>
+
+      <div class="menu-card reveal">
+        <div class="card-img-wrap">
+          <img src="imad-786-w1NiWDrp68M-unsplash.jpg" alt="Avocado Toast" />
+        </div>
+        <div class="menu-card-body">
+          <div><h3>Avocado Toast</h3><p>Sourdough, poached egg, chili</p></div>
+          <span class="menu-price">₹280</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       CONTACT SECTION
+  ============================================================ -->
+  <section id="contact">
+
+    <div class="reveal">
+      <p class="section-label">Get In Touch</p>
+      <h2 class="section-title">Visit Us or Drop a Line</h2>
+      <div class="section-divider"></div>
+
+      <ul class="contact-info-list">
+        <li class="contact-info-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <h4>Location</h4>
+            <p>42 Banjara Hills Road No. 10,<br>Hyderabad, Telangana 500034</p>
+          </div>
+        </li>
+        <li class="contact-info-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <h4>Phone</h4>
+            <a href="tel:+91XXXXXXXXXX">+91 XXXXXXXXXX</a>
+          </div>
+        </li>
+        <li class="contact-info-item">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <h4>Email</h4>
+            <a href="mailto:hello@brewedco.in">hello@brewedco.in</a>
+          </div>
+        </li>
+        <li class="contact-info-item">
+          <div class="contact-icon">🕐</div>
+          <div>
+            <h4>Hours</h4>
+            <p>Mon – Fri: 7:30 AM – 9:00 PM<br>Sat – Sun: 8:00 AM – 10:00 PM</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="reveal">
+      <form class="contact-form" onsubmit="handleFormSubmit(event)">
+        <input type="text"  placeholder="Your Name"     required />
+        <input type="email" placeholder="Email Address"  required />
+        <input type="text"  placeholder="Subject" />
+        <textarea           placeholder="Your Message…"></textarea>
+        <button type="submit" class="btn-primary" style="border:none;cursor:pointer;" id="submitBtn">
+          Send Message →
+        </button>
+        <!-- Success message (hidden by default) -->
+        <p id="formSuccess" style="display:none; color:var(--gold); font-size:0.88rem; text-align:center; letter-spacing:1px;">
+          ✓ Message sent! We'll get back to you soon.
+        </p>
+      </form>
+    </div>
+
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER — your personal developer credit lives here
+  ============================================================ -->
+  <footer>
+    <p class="cafe-credit">© 2024 <span>Brewed &amp; Co.</span> · Crafted with ♥ in Hyderabad</p>
+    <p class="dev-credit">
+      Designed &amp; Developed by
+      <a href="#" title="Syed Muzamil — Frontend Developer">Syed Muzamil</a>
+      ·Hyderabad
+    </p>
+  </footer>
+
+
+  <!-- ============================================================
+       JAVASCRIPT
+  ============================================================ -->
+  <script>
+
+    // ----------------------------------------------------------
+    // 1. CUSTOM CURSOR — follows mouse smoothly
+    // ----------------------------------------------------------
+    const cursor     = document.getElementById('cursor');
+    const cursorRing = document.getElementById('cursorRing');
+
+    // Track mouse position
+    document.addEventListener('mousemove', (e) => {
+      cursor.style.left     = e.clientX + 'px';
+      cursor.style.top      = e.clientY + 'px';
+      cursorRing.style.left = e.clientX + 'px';
+      cursorRing.style.top  = e.clientY + 'px';
+    });
+
+    // Grow cursor when hovering links or buttons
+    document.querySelectorAll('a, button').forEach(el => {
+      el.addEventListener('mouseenter', () => {
+        cursor.style.width  = '18px';
+        cursor.style.height = '18px';
+        cursor.style.background = 'transparent';
+        cursor.style.border = '2px solid var(--gold)';
+      });
+      el.addEventListener('mouseleave', () => {
+        cursor.style.width  = '10px';
+        cursor.style.height = '10px';
+        cursor.style.background = 'var(--gold)';
+        cursor.style.border = 'none';
+      });
+    });
+
+
+    // ----------------------------------------------------------
+    // 2. NAVBAR — adds shadow on scroll
+    // ----------------------------------------------------------
+    const navbar = document.getElementById('navbar');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 60) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+
+    // ----------------------------------------------------------
+    // 3. MOBILE HAMBURGER MENU
+    // ----------------------------------------------------------
+    const hamburger = document.getElementById('hamburger');
+    const navLinks  = document.getElementById('navLinks');
+
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+      hamburger.classList.toggle('open'); // animates to X
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        hamburger.classList.remove('open');
+      });
+    });
+
+
+    // ----------------------------------------------------------
+    // 4. MENU TABS — active state toggle
+    // ----------------------------------------------------------
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+
+
+    // ----------------------------------------------------------
+    // 5. SCROLL REVEAL — elements fade up as user scrolls
+    //    Uses IntersectionObserver (no library needed)
+    // ----------------------------------------------------------
+    const revealEls = document.querySelectorAll('.reveal');
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          // Stagger delay so elements don't all appear at once
+          entry.target.style.transitionDelay = (i % 4) * 0.1 + 's';
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    revealEls.forEach(el => revealObserver.observe(el));
+
+
+    // ----------------------------------------------------------
+    // 6. CONTACT FORM — fake success state for demo
+    //    (Shows clients you think about user experience)
+    // ----------------------------------------------------------
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      const btn     = document.getElementById('submitBtn');
+      const success = document.getElementById('formSuccess');
+
+      // Show loading state
+      btn.textContent = 'Sending…';
+      btn.style.opacity = '0.7';
+
+      // Simulate a short delay (like a real form submission)
+      setTimeout(() => {
+        btn.style.display = 'none';
+        success.style.display = 'block';
+        e.target.reset(); // clear the form
+      }, 1200);
+    }
+
+  </script>
+
+</body>
+</html>
